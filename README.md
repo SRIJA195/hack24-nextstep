@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Smart Career Guidance System
 
 A modern, full-stack web application that helps students discover the best career path based on their interests, skills, and education level.
@@ -176,4 +175,4 @@ MIT License - feel free to use this project for learning and presentations!
 =======
 # hack24-nextstep
 An AI-powered career guidance platform that provides personalized roadmaps, skill recommendations, and smart insights to help students choose the right path.
->>>>>>> 04be6662e6d3e52d7be37d36a9531d2bb6e0a4f6
+
